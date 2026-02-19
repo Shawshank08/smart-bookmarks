@@ -8,7 +8,11 @@ export default function AuthSection({ user, setUser }: any) {
     await supabase.auth.signInWithOAuth({
       provider: "google",
       options: {
-        redirectTo: "http://localhost:3000"
+        redirectTo: "http://localhost:3000",
+        queryParams:{
+          prompt:'select_account',
+          access_type:'offline',
+        }
       }
     })
   }
