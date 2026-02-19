@@ -7,7 +7,6 @@ import BookmarkForm from "@/components/BookmarkForm"
 import BookmarkList from "@/components/BookmarkList"
 import type { User } from "@supabase/supabase-js"
 import type { Bookmark } from "@/types"
-
 export default function Home() {
   const [user, setUser] = useState<User | null>(null)
   const [bookmarks, setBookmarks] = useState<Bookmark[]>([])
